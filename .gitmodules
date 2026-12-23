@@ -1,6 +1,6 @@
 [submodule "kojoServiceFrontEnd"]
 	path = kojoServiceFrontEnd
-	url = https://github.com/norkojj/book-catalog.git
+	url = https://github.com/norkojj/kojoServiceFrontEnd.git
 [submodule "kojoBookService"]
 	path = kojoBookService
 	url = https://github.com/norkojj/kojoBookService.git
